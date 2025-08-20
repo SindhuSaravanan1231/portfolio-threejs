@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Sindhu Sarvanan</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/jpg" href="/image/s.jpg" class="letter" />
+
+    <!-- Link your external CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        min-height: 100vh;
+        overflow-x: hidden; /* Allow vertical scroll */
+      }
+
+      #finisher-background {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: -1;
+        width: 100%;
+        height: 120%;
+        pointer-events: none; /* Allows clicks through */
+      }
+
+      app-root {
+        position: relative;
+        z-index: 1;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="finisher-background" class="header finisher-header"></div>
+
+    <!-- HEADER COMPONENT -->
+
+    <div class="row">
+      <div class="header">
+        <div class="nav-container">
+          <div class="circle-image">
+            <img src="/image/fish3.png" alt="Fish" />
+          </div>
+          <div class="navbar">
+            <span class="logo">Sindhu Saravanan</span>
+            <ul class="menu">
+              <li onclick="scrollToSection('about')">About</li>
+              <li onclick="scrollToSection('skill')">Skills</li>
+              <li onclick="scrollToSection('contact')">Contact</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="">
+        <div class="social-container right-align">
+          <div class="circle-image small-circle">
+            <img src="/image/fish3.png" alt="Fish" />
+          </div>
+          <div class="navbar small-navbar">
+            <ul class="menu small-menu">
+              <li>
+                <a href="https://wa.me/917810038744" target="_blank">
+                  <i class="fab fa-whatsapp social-icon outline"></i>
+                  <i class="fab fa-whatsapp social-icon filled"></i>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/sindhu-saravanan-3b216b24b/"
+                  target="_blank"
+                >
+                  <i class="fab fa-linkedin-in social-icon outline"></i>
+                  <i class="fab fa-linkedin-in social-icon filled"></i>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/SindhuSaravanan1231"
+                  target="_blank"
+                >
+                  <i class="fab fa-github social-icon outline"></i>
+                  <i class="fab fa-github social-icon filled"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Home container -->
+
+    <section id="home" class="section home-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Left Column -->
+          <div class="col-12 col-md-6 mb-4 mb-md-0">
+            <h2 class="top1">Full Stack Developer</h2>
+            <p class="punch1">
+              <span class="highlight">Pixels</span> with purpose,<br />
+              <span class="highlight">code</span> with character.
+            </p>
+            <p class="punch2">
+              I’m a Full-Stack Developer crafting dynamic, high-performance web
+              applications — blending clean code, intuitive design, and seamless
+              functionality. Explore my work and skills.
+            </p>
+            <div class="resume-btn">
+              <a
+                href="https://drive.google.com/drive/folders/1dvgjqxz_sK3ZlYlx-m6QAeUSC9XRh1jK?usp=sharing"
+                target="_blank"
+                class="btn btn-primary"
+              >
+                <i class="fa fa-location-arrow outline-icon"></i> View Resume
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div class="col-12 col-md-6 text-center right-side">
+            <div id="threeContainer" class="three-container">
+              <div class="profile-container">
+                <img
+                  class="photo1 img-fluid"
+                  src="/image/wd311.png"
+                  alt="Profile"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three.js -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+
+    <!-- About container  -->
+
+    <section id="about" #aboutSection class="section about-section">
+      <div class="intro">
+        <p>I’m glad you’re here</p>
+      </div>
+
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-md-12 selfintro">
+            <div>
+              <h2 class="experience1 highlight">Hey everyone</h2>
+            </div>
+            <img class="photo2" src="/image/img4.jpg" alt="Profile" />
+            <p class="intro1">
+              I’m Sindhu, a passionate developer driven to create user-friendly
+              solutions and explore new technologies. I completed a 3-month
+              full-stack development internship at Saint-Gobain, gaining
+              hands-on experience in building and enhancing web applications.
+            </p>
+          </div>
+
+          <div class="col-lg-6 col-md-12">
+            <div class="circle-container">
+              <div class="center-image">
+                <img class="tech" src="/image/tech1.png" alt="Center" />
+              </div>
+              <div class="circle">
+                <img class="logoicon" src="/image/html1.jpg" alt="" />
+                <img class="logoicon" src="/image/css1.png" alt="" />
+                <img class="logoicon" src="/image/js1.png" alt="" />
+                <img class="logoicon" src="/image/angular1.png" alt="" />
+                <img class="logoicon" src="/image/bootstrap1.png" alt="" />
+                <img class="logoicon" src="/image/c.png" alt="" />
+                <img class="logoicon" src="/image/dotnet1.jpg" alt="" />
+                <img class="logoicon" src="/image/ts1.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-12 selfintro">
+            <div class="wave-left"></div>
+            <div class="wave-right"></div>
+            <div>
+              <h2 class="experience1 highlight">Experience</h2>
+            </div>
+            <div class="wdimg">
+              <img class="wdimg1" src="/image/wd51.png" alt="Profile" />
+            </div>
+            <div>
+              <p class="experience">
+                SAINT-GOBAIN Full Stack Development Intern | (Mar 25 - May 25)
+                Tech Stack : HTML, CSS, JavaScript, Type Script, angular17,
+                bootstrap, SQL,C# .NET. Agile Methodology Roles and
+                Responsibility: I contributed in the development of the Gate
+                Vission - User Management Component, a web application designed
+                to streamline project tracking and collaboration. I worked
+                extensively with Angular 18 on the front end and C# .NET for
+                backend API services, implementing RESTful APIs that enhanced
+                data fetching and overall application performance.I actively
+                participated in Agile sprints, code reviews, and the full
+                software development lifecycle (SDLC).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project container -->
+
+    <section id="project" class="section1 skill-section">
+      <div class="intro">
+        <p>My Projects</p>
+      </div>
+      <div>
+        <div class="row project-container animate-row">
+          <!-- <div class="col-6">
+            <img class="projimg" src="/image/sgscreen.png" alt="" />
+          </div> -->
+          <div class="col-6 animate-card">
+            <div class="card">
+              <img class="projimg" src="/image/sgscreen.png" alt="" />
+            </div>
+          </div>
+          <div class="col-6">
+            <h3 class="projectheading">
+              User <span class="highlight">Management</span> - Gate Vision
+            </h3>
+            <p class="projectpara">
+              User Management System using Angular Material on the frontend and
+              a .NET 6 Web API backend with Entity Framework Core for data
+              persistence. The interface features a responsive Material table to
+              display users data, the backend implements DTOs for clean data
+              transfer, role-based validation, and CRUD operations, while the
+              frontend communicates with the API through Angular services.
+            </p>
+
+            <a
+              href="https://github.com/SindhuSaravanan1231"
+              class="project-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View Project</a
+            >
+          </div>
+        </div>
+
+        <div class="row project-container animate-row">
+          <!-- <div class="col-6">
+            <img class="projimg" src="/image/portfolio.png" alt="" />
+          </div> -->
+          <div class="col-6 animate-card">
+            <div class="card">
+              <img class="projimg" src="/image/portfolio.png" alt="" />
+            </div>
+          </div>
+          <div class="col-6">
+            <h3 class="projectheading">
+              Responsive <span class="highlight">Portfolio</span> Website
+            </h3>
+            <p class="projectpara">
+              Step into my world of code and creativity. This responsive
+              portfolio showcases my work through a clean, modern design built
+              with Angular and enhanced by immersive Three.js animations. Every
+              section is crafted to adapt beautifully across devices, combining
+              functionality with visual appeal to create an interactive and
+              memorable user experience.
+            </p>
+            <a
+              href="https://github.com/SindhuSaravanan1231"
+              class="project-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View Project</a
+            >
+          </div>
+        </div>
+
+        <div class="row project-container animate-row">
+          <!-- <div class="col-6 ">
+            <img class="projimg " src="/image/bb3.jpg" alt="" />
+          </div> -->
+
+          <div class="col-6 animate-card">
+            <div class="card">
+              <img class="projimg" src="/image/bb3.jpg" alt="" />
+            </div>
+          </div>
+
+          <div class="col-6">
+            <h3 class="projectheading">
+              Business <span class="highlight">Brochure</span> Website
+            </h3>
+            <p class="projectpara">
+              Our brochure is designed to extend our network and showcase the
+              unique talents that set us apart. By connecting with the right
+              people and sharing our expertise, we aim to create opportunities,
+              foster collaboration, and build lasting relationships. This is
+              more than just an introduction — it’s an invitation to explore
+              possibilities and grow together.
+            </p>
+            <a
+              href="https://saravanancontractorportfolio.netlify.app/"
+              class="project-btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View Project</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skill container -->
+
+    <section id="skill" #skillSection class="section skill-section">
+      <div>
+        <div class="intro">
+          <p>My Skills</p>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-3 col-md-6 col-12 border1 section-box">
+            <h3>Frontend</h3>
+            <p>
+              I specialize in building engaging and responsive user interfaces
+              using HTML, CSS, JavaScript, and TypeScript. With expertise in
+              Angular 19 and Bootstrap, I craft visually appealing designs that
+              provide a smooth and interactive user experience across devices.
+            </p>
+          </div>
+          <div
+            class="col-lg-6 col-md-12 col-12 section-box center-section text-center"
+          >
+            <!-- <div><h2>Full Stack Development</h2></div> -->
+            <br />
+            <div>
+              <img class="skillimg" src="/image/brain111.png" alt="" />
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-12 border1 section-box">
+            <h3>Backend</h3>
+            <p>
+              I create secure and scalable backend systems using .NET, C#, and
+              Node.js. My work involves designing APIs, handling databases, and
+              ensuring efficient communication between application layers to
+              deliver high-performance, reliable solutions.
+            </p>
+          </div>
+        </div>
+        <div class="skills-wrapper">
+          <div class="skills-container">
+            <img class="skill" src="/image/html1.jpg" alt="" />
+            <img class="skill" src="/image/css1.png" alt="" />
+            <img class="skill" src="/image/js1.png" alt="" />
+            <img class="skill" src="/image/angular1.png" alt="" />
+            <img class="skill" src="/image/bootstrap1.png" alt="" />
+            <img class="skill" src="/image/c.png" alt="" />
+            <img class="skill" src="/image/dotnet1.jpg" alt="" />
+            <img class="skill" src="/image/ts1.jpg" alt="" />
+            <img class="skill" src="/image/git1.png" alt="" />
+            <img class="skill" src="/image/Java1.png" alt="" />
+            <img class="skill" src="/image/Figma1.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact container -->
+
+    <section id="contact" #contactSection class="section skill-section">
+      <div>
+        <div class="intro">
+          <p>Let's Talk</p>
+        </div>
+        <div class="row">
+          <div class="col-12 col-md-6 contact-info mb-4 mb-md-0">
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <span>+91 7810038744</span>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <a class="no-underline" href="mailto:s.sindhu1231&#64;gmail.com"
+                ><span class="contact-item">s.sindhu1231&#64;gmail.com</span></a
+              >
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-linkedin"></i>
+              <a
+                class="no-underline"
+                href="https://www.linkedin.com/in/sindhu-saravanan-3b216b24b/"
+                target="_blank"
+                ><span class="contact-item">Sindhu Saravanan</span></a
+              >
+            </div>
+          </div>
+          <div class="col-12 col-md-6 formcontainer">
+            <div>
+              <p class="formpara">
+                From crafting new websites to enhancing existing platforms and
+                creating unique projects, I’m here to turn your ideas into
+                reality.
+              </p>
+            </div>
+            <div>
+              <form action="https://formspree.io/f/mwpqzepo" method="POST">
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Your Name"
+                  required
+                />
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Your Email"
+                  required
+                />
+                <textarea name="message" placeholder="Your Message"></textarea>
+                <button type="submit">Send</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <app-root></app-root>
+
+    <!-- External JS -->
+    <script src="assets/js/finisher-header.es5.min.js"></script>
+    <script src="app.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        if (typeof FinisherHeader !== "undefined") {
+          new FinisherHeader({
+            count: 35,
+            size: { min: 5, max: 57, pulse: 0.2 },
+            speed: { x: { min: 0, max: 0.4 }, y: { min: 0, max: 0.4 } },
+            colors: {
+              background: "#090c4b",
+              particles: ["#60abff", "#87ddfe", "#8481ff"],
+            },
+            blending: "none",
+            opacity: { center: 0.3, edge: 0.5 },
+            skew: 0,
+            shapes: ["c"],
+            element: "finisher-background",
+          });
+        } else {
+          console.error("FinisherHeader is not loaded!");
+        }
+      });
+    </script>
+  </body>
+</html>
